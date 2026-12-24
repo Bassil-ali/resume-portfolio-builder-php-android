@@ -8,3 +8,9 @@ One page is built and pushed every day.
 - Day 1: Home page (`index.php`)
 - Day 2: Resume form with validation, session draft and live preview (`resume.php`)
 - Day 3: Portfolio templates with style picker and draft preview (`templates.php`)
+- Day 4: AI agent chat with quick prompts, session history and offline assistant fallback (`ai.php`)
+
+## AI configuration
+Set `AI_API_KEY`, `AI_API_URL` (OpenAI-compatible chat completions endpoint) and
+`AI_MODEL` as server environment variables. Never commit API keys. Without them,
+`ai.php` answers with its built-in assistant using your saved resume draft.
