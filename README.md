@@ -10,6 +10,7 @@ One page is built and pushed every day.
 - Day 3: Portfolio templates with style picker and draft preview (`templates.php`)
 - Day 4: AI agent chat with quick prompts, session history and offline assistant fallback (`ai.php`)
 - Day 5: Export page with completeness checklist, print / save as PDF, and .txt / .html downloads (`export.php`)
+- Day 6: Public profile page with social links, availability badge, skills and featured projects (`profile.php`)
 
 ## AI configuration
 Set `AI_API_KEY`, `AI_API_URL` (OpenAI-compatible chat completions endpoint) and
