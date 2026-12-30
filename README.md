@@ -14,6 +14,7 @@ One page is built and pushed every day.
 - Day 7: Settings page with language (English/Arabic RTL), theme, default template, privacy toggles, export page size, AI status and clear-data control (`settings.php`)
 - Day 8: Projects page to add, edit, delete, search and feature portfolio projects with tech tags and live/code links (`projects.php`)
 - Day 9: Skills page to add, edit, delete, search and filter skills by category, level and years, import from the resume draft, and sync strongest-first back to the resume (`skills.php`)
+- Day 10: Experience page to add, edit, delete and search work roles with start/end months, current-role flag, duration totals, and sync current-first back to the resume (`experience.php`)
 
 ## AI configuration
 Set `AI_API_KEY`, `AI_API_URL` (OpenAI-compatible chat completions endpoint) and
