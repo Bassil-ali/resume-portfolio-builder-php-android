@@ -20,8 +20,10 @@ One page is built and pushed every day.
 - Education page to add, edit, delete and search qualifications with degree level, field, institution, start/graduation years, currently-studying flag and grade, and sync current-first back to the resume (`education.php`)
 
 ## NativePHP for Mobile (Android)
-The home page is migrated: `routes/web.php`, `app/Http/Controllers/HomeController.php`
-and `resources/views/home.blade.php`, with `composer.json` requiring
+The home and resume pages are migrated: `routes/web.php`,
+`app/Http/Controllers/HomeController.php`, `resources/views/home.blade.php`,
+`app/Http/Controllers/ResumeController.php` (validation, session draft) and
+`resources/views/resume.blade.php` (form with live preview), with `composer.json` requiring
 `nativephp/mobile` and the app identity in `config/nativephp.php`.
 In a full Laravel checkout: `composer install`, copy `.env.example` to `.env`,
 then `php artisan native:install` and `php artisan native:run` for Android.

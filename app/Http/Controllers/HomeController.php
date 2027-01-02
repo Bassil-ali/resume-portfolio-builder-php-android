@@ -17,7 +17,7 @@ class HomeController extends Controller
         return view('home', [
             'title' => 'Resume & Portfolio Builder',
             'links' => [
-                ['label' => 'Create Resume', 'url' => 'resume.php'],
+                ['label' => 'Create Resume', 'url' => route('resume')],
                 ['label' => 'Portfolio Templates', 'url' => 'templates.php'],
                 ['label' => 'Ask AI Agent', 'url' => 'ai.php'],
                 ['label' => 'My Profile', 'url' => 'profile.php'],
